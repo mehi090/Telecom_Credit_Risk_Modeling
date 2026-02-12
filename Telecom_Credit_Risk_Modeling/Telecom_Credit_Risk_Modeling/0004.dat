@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><PMML xmlns="http://www.dmg.org/PMML-4_2" version="4.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Header copyright="(C) Copyright IBM Corp. 1994, 2015">
+<Application name="IBM SPSS Modeler" version="18"/>
+</Header>
+<DataDictionary numberOfFields="2">
+<DataField dataType="double" name="Overdue_L6_AVR" optype="continuous">
+<Extension extender="spss" name="storageType" value="numeric"/>
+</DataField>
+<DataField dataType="double" name="Overdue_L6_FLG" optype="categorical">
+<Extension extender="spss" name="storageType" value="numeric"/>
+<Value property="valid" value="0"/>
+<Value property="valid" value="1"/>
+</DataField>
+</DataDictionary>
+<TreeModel algorithmName="C5" functionName="classification" missingValueStrategy="weightedConfidence" modelName="C5 1">
+<Extension extender="spss" name="missingValueStrategy" value="weightedConfidence"/>
+<MiningSchema>
+<MiningField name="Overdue_L6_AVR" usageType="active"/>
+<MiningField name="Overdue_L6_FLG" usageType="predicted"/>
+</MiningSchema>
+<Node defaultChild="2" id="0" recordCount="25937" score="1">
+<Extension extender="spss" name="defaultChild" value="1"/>
+<True/>
+<ScoreDistribution confidence="0.18336739021475112" recordCount="4756" value="0"/>
+<ScoreDistribution confidence="0.8166326097852489" recordCount="21181" value="1"/>
+<Node id="1" recordCount="4756" score="0">
+<SimplePredicate field="Overdue_L6_AVR" operator="lessOrEqual" value="0"/>
+<ScoreDistribution confidence="1.0" recordCount="4756" value="0"/>
+<ScoreDistribution confidence="0.0" recordCount="0" value="1"/>
+</Node>
+<Node id="2" recordCount="21181" score="1">
+<SimplePredicate field="Overdue_L6_AVR" operator="greaterThan" value="0"/>
+<ScoreDistribution confidence="0.0" recordCount="0" value="0"/>
+<ScoreDistribution confidence="1.0" recordCount="21181" value="1"/>
+</Node>
+</Node>
+</TreeModel>
+</PMML>

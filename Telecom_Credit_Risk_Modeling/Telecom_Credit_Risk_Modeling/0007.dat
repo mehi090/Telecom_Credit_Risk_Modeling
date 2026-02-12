@@ -1,0 +1,349 @@
+
+<PMML version="4.2" xmlns="http://www.dmg.org/PMML-4_2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.dmg.org/PMML-4_2 pmml-4-2.xsd">
+<Header copyright="Copyright(c) IBM Corp. 1989-2015. All rights reserved.">
+<Application name="IBM SPSS Modeler Common" version="18.0.0.0"/>
+<Timestamp/>
+</Header>
+<DataDictionary numberOfFields="50">
+<DataField name="SUBS_ID" displayName="SUBS_ID" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Paid_M0" displayName="Invoice_Paid_M0" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Paid_M1" displayName="Invoice_Paid_M1" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Paid_M2" displayName="Invoice_Paid_M2" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Paid_M3" displayName="Invoice_Paid_M3" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Paid_M4" displayName="Invoice_Paid_M4" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Paid_M5" displayName="Invoice_Paid_M5" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Gender" displayName="Gender" optype="categorical" isCyclic="0" dataType="string">
+<Value value="E" displayValue="E" property="valid"/>
+<Value value="K" displayValue="K" property="valid"/>
+</DataField>
+<DataField name="Marital_Status" displayName="Marital_Status" optype="categorical" isCyclic="0" dataType="string">
+<Value value="BEKAR" displayValue="BEKAR" property="valid"/>
+<Value value="BOŞANMIŞ" displayValue="BOŞANMIŞ" property="valid"/>
+<Value value="BİLİNMEYEN" displayValue="BİLİNMEYEN" property="valid"/>
+<Value value="DUL" displayValue="DUL" property="valid"/>
+<Value value="EVLİ" displayValue="EVLİ" property="valid"/>
+</DataField>
+<DataField name="Education" displayName="Education" optype="categorical" isCyclic="0" dataType="string">
+<Value value="" property="valid"/>
+<Value value="Lise" displayValue="Lise" property="valid"/>
+<Value value="MasterDoktora" displayValue="MasterDoktora" property="valid"/>
+<Value value="OrtaOkul" displayValue="OrtaOkul" property="valid"/>
+<Value value="Yüksekokul" displayValue="Yüksekokul" property="valid"/>
+<Value value="Üniversite" displayValue="Üniversite" property="valid"/>
+<Value value="İlkokul" displayValue="İlkokul" property="valid"/>
+</DataField>
+<DataField name="Address_City" displayName="Address_City" optype="categorical" isCyclic="0" dataType="string">
+<Value value="10" displayValue="10" property="valid"/>
+<Value value="11" displayValue="11" property="valid"/>
+<Value value="16" displayValue="16" property="valid"/>
+<Value value="17" displayValue="17" property="valid"/>
+<Value value="22" displayValue="22" property="valid"/>
+<Value value="34" displayValue="34" property="valid"/>
+<Value value="39" displayValue="39" property="valid"/>
+<Value value="41" displayValue="41" property="valid"/>
+<Value value="54" displayValue="54" property="valid"/>
+<Value value="59" displayValue="59" property="valid"/>
+<Value value="77" displayValue="77" property="valid"/>
+</DataField>
+<DataField name="Tariff_Plan" displayName="Tariff_Plan" optype="categorical" isCyclic="0" dataType="string">
+<Value value="TP1" displayValue="TP1" property="valid"/>
+<Value value="TP2" displayValue="TP2" property="valid"/>
+<Value value="TP3" displayValue="TP3" property="valid"/>
+<Value value="TP4" displayValue="TP4" property="valid"/>
+<Value value="TP5" displayValue="TP5" property="valid"/>
+<Value value="TP6" displayValue="TP6" property="valid"/>
+<Value value="TP7" displayValue="TP7" property="valid"/>
+<Value value="TP8" displayValue="TP8" property="valid"/>
+</DataField>
+<DataField name="Home_Phone_FLG" displayName="Home_Phone_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Work_Phone_FLG" displayName="Work_Phone_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Other_Phone_FLG" displayName="Other_Phone_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Phone_CNT" displayName="Phone_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+</DataField>
+<DataField name="GPRS_FLG" displayName="GPRS_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="International_FLG" displayName="International_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Automatic_Payment_FLG" displayName="Automatic_Payment_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Roaming_FLG" displayName="Roaming_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Active_Line_CNT" displayName="Active_Line_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+<Value value="4" displayValue="4.0" property="valid"/>
+<Value value="5" displayValue="5.0" property="valid"/>
+<Value value="6" displayValue="6.0" property="valid"/>
+<Value value="7" displayValue="7.0" property="valid"/>
+<Value value="8" displayValue="8.0" property="valid"/>
+<Value value="9" displayValue="9.0" property="valid"/>
+<Value value="10" displayValue="10.0" property="valid"/>
+<Value value="13" displayValue="13.0" property="valid"/>
+<Value value="14" displayValue="14.0" property="valid"/>
+</DataField>
+<DataField name="Inactive_Line_CNT" displayName="Inactive_Line_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+<Value value="4" displayValue="4.0" property="valid"/>
+<Value value="5" displayValue="5.0" property="valid"/>
+<Value value="6" displayValue="6.0" property="valid"/>
+<Value value="7" displayValue="7.0" property="valid"/>
+<Value value="8" displayValue="8.0" property="valid"/>
+<Value value="9" displayValue="9.0" property="valid"/>
+<Value value="10" displayValue="10.0" property="valid"/>
+<Value value="11" displayValue="11.0" property="valid"/>
+</DataField>
+<DataField name="Black_List_FLG" displayName="Black_List_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Invoice_M0" displayName="Invoice_M0" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_M1" displayName="Invoice_M1" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_M2" displayName="Invoice_M2" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_M3" displayName="Invoice_M3" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_M4" displayName="Invoice_M4" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_M5" displayName="Invoice_M5" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_National_L6_AVR" displayName="Invoice_National_L6_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_International_L6_AVR" displayName="Invoice_International_L6_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Roaming_L6_AVR" displayName="Invoice_Roaming_L6_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_SMS_L6_AVR" displayName="Invoice_SMS_L6_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Invoice_Voice_L6_AVR6" displayName="Invoice_Voice_L6_AVR6" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_CNT" displayName="Overdue_CNT" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_Invoice_AVR" displayName="Overdue_Invoice_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_AVR" displayName="Overdue_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_L6_AVR" displayName="Overdue_L6_AVR" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_Max_L6_AMT" displayName="Overdue_Max_L6_AMT" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_Sequential_L12_CNT" displayName="Overdue_Sequential_L12_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+<Value value="4" displayValue="4.0" property="valid"/>
+<Value value="5" displayValue="5.0" property="valid"/>
+<Value value="6" displayValue="6.0" property="valid"/>
+<Value value="7" displayValue="7.0" property="valid"/>
+<Value value="8" displayValue="8.0" property="valid"/>
+<Value value="9" displayValue="9.0" property="valid"/>
+<Value value="10" displayValue="10.0" property="valid"/>
+<Value value="11" displayValue="11.0" property="valid"/>
+<Value value="12" displayValue="12.0" property="valid"/>
+</DataField>
+<DataField name="Pay_Type_Distinct_CNT" displayName="Pay_Type_Distinct_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+<Value value="4" displayValue="4.0" property="valid"/>
+</DataField>
+<DataField name="Pay_Type_Preferred_Method" displayName="Pay_Type_Preferred_Method" optype="categorical" isCyclic="0" dataType="string">
+<Value value="Pay_Type_1" displayValue="Pay_Type_1" property="valid"/>
+<Value value="Pay_Type_2" displayValue="Pay_Type_2" property="valid"/>
+<Value value="Pay_Type_3" displayValue="Pay_Type_3" property="valid"/>
+<Value value="Pay_Type_4" displayValue="Pay_Type_4" property="valid"/>
+</DataField>
+<DataField name="MO_Barred_CNT" displayName="MO_Barred_CNT" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="MO_Barred_L6_CNT" displayName="MO_Barred_L6_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+<Value value="4" displayValue="4.0" property="valid"/>
+<Value value="5" displayValue="5.0" property="valid"/>
+<Value value="6" displayValue="6.0" property="valid"/>
+</DataField>
+<DataField name="MT_Barred_CNT" displayName="MT_Barred_CNT" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+<Value value="2" displayValue="2.0" property="valid"/>
+<Value value="3" displayValue="3.0" property="valid"/>
+<Value value="4" displayValue="4.0" property="valid"/>
+<Value value="5" displayValue="5.0" property="valid"/>
+<Value value="6" displayValue="6.0" property="valid"/>
+<Value value="7" displayValue="7.0" property="valid"/>
+<Value value="8" displayValue="8.0" property="valid"/>
+<Value value="9" displayValue="9.0" property="valid"/>
+</DataField>
+<DataField name="Target_IDD30" displayName="Target_IDD30" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Target_IDD60" displayName="Target_IDD60" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Target_IDD90" displayName="Target_IDD90" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+<DataField name="Overdue_Flag" displayName="Overdue_Flag" optype="continuous" isCyclic="0" dataType="double"/>
+<DataField name="Overdue_L6_FLG" displayName="Overdue_L6_FLG" optype="categorical" isCyclic="0" dataType="double">
+<Value value="0" displayValue="0.0" property="valid"/>
+<Value value="1" displayValue="1.0" property="valid"/>
+</DataField>
+</DataDictionary>
+<TreeModel algorithmName="Quest" functionName="classification">
+<Extension extender="spss.com">
+<X-risk value="0"/>
+<X-seOfRisk value="0"/>
+</Extension>
+<MiningSchema>
+<MiningField name="Overdue_L6_AVR" usageType="active"/>
+<MiningField name="Overdue_Max_L6_AMT" usageType="active"/>
+<MiningField name="Overdue_Sequential_L12_CNT" usageType="active"/>
+<MiningField name="Overdue_Invoice_AVR" usageType="active"/>
+<MiningField name="Overdue_CNT" usageType="active"/>
+<MiningField name="Overdue_AVR" usageType="active"/>
+<MiningField name="Overdue_L6_FLG" usageType="predicted"/>
+</MiningSchema>
+<ModelStats>
+<UnivariateStats field="Overdue_L6_AVR">
+<Counts totalFreq="18269" missingFreq="0" invalidFreq="0"/>
+<NumericInfo minimum="0" maximum="152"/>
+</UnivariateStats>
+<UnivariateStats field="Overdue_Max_L6_AMT">
+<Counts totalFreq="18269" missingFreq="0" invalidFreq="0"/>
+<NumericInfo minimum="0" maximum="2769.1"/>
+</UnivariateStats>
+<UnivariateStats field="Overdue_Sequential_L12_CNT">
+<Counts totalFreq="18269" missingFreq="0" invalidFreq="0"/>
+</UnivariateStats>
+<UnivariateStats field="Overdue_Invoice_AVR">
+<Counts totalFreq="18269" missingFreq="0" invalidFreq="0"/>
+<NumericInfo minimum="0" maximum="582.230769230769"/>
+</UnivariateStats>
+<UnivariateStats field="Overdue_CNT">
+<Counts totalFreq="18269" missingFreq="0" invalidFreq="0"/>
+<NumericInfo minimum="0" maximum="112"/>
+</UnivariateStats>
+<UnivariateStats field="Overdue_AVR">
+<Counts totalFreq="18269" missingFreq="0" invalidFreq="0"/>
+<NumericInfo minimum="0" maximum="610.384615384615"/>
+</UnivariateStats>
+</ModelStats>
+<Node score="1" recordCount="18269" id="0" defaultChild="2">
+<Extension>
+<X-Node>
+<X-NodeStats fStats="3752.02316413198" adjPValue="0" df1="1" df2="18267"/>
+</X-Node>
+</Extension>
+<True/>
+<ScoreDistribution recordCount="3346" value="0" probability="0.18315178718047" confidence="0.18315178718047">
+<Extension extender="spss.com" name="probability" value="0.18315178718047"/>
+</ScoreDistribution>
+<ScoreDistribution recordCount="14923" value="1" probability="0.81684821281953" confidence="0.81684821281953">
+<Extension extender="spss.com" name="probability" value="0.81684821281953"/>
+</ScoreDistribution>
+<Node score="0" recordCount="3346" id="1">
+<CompoundPredicate booleanOperator="surrogate">
+<CompoundPredicate booleanOperator="and">
+<True/>
+<SimplePredicate field="Overdue_L6_AVR" operator="lessOrEqual" value="0"/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<True/>
+<SimplePredicate field="Overdue_Max_L6_AMT" operator="lessOrEqual" value="0.45"/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="or">
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="0"/>
+<False/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<True/>
+<SimplePredicate field="Overdue_Invoice_AVR" operator="lessOrEqual" value="0.399186991869919"/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<True/>
+<SimplePredicate field="Overdue_CNT" operator="lessOrEqual" value="1.5"/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<True/>
+<SimplePredicate field="Overdue_AVR" operator="lessOrEqual" value="1.07142857142857"/>
+</CompoundPredicate>
+<False/>
+</CompoundPredicate>
+<ScoreDistribution recordCount="3346" value="0" probability="1" confidence="1">
+<Extension extender="spss.com" name="probability" value="1"/>
+</ScoreDistribution>
+<ScoreDistribution recordCount="0" value="1" probability="0" confidence="0">
+<Extension extender="spss.com" name="probability" value="0"/>
+</ScoreDistribution>
+</Node>
+<Node score="1" recordCount="14923" id="2">
+<CompoundPredicate booleanOperator="surrogate">
+<CompoundPredicate booleanOperator="and">
+<SimplePredicate field="Overdue_L6_AVR" operator="greaterThan" value="0"/>
+<True/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<SimplePredicate field="Overdue_Max_L6_AMT" operator="greaterThan" value="0.45"/>
+<True/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="or">
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="1"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="2"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="3"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="4"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="5"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="6"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="7"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="8"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="9"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="10"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="11"/>
+<SimplePredicate field="Overdue_Sequential_L12_CNT" operator="equal" value="12"/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<SimplePredicate field="Overdue_Invoice_AVR" operator="greaterThan" value="0.399186991869919"/>
+<True/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<SimplePredicate field="Overdue_CNT" operator="greaterThan" value="1.5"/>
+<True/>
+</CompoundPredicate>
+<CompoundPredicate booleanOperator="and">
+<SimplePredicate field="Overdue_AVR" operator="greaterThan" value="1.07142857142857"/>
+<True/>
+</CompoundPredicate>
+<True/>
+</CompoundPredicate>
+<ScoreDistribution recordCount="0" value="0" probability="0" confidence="0">
+<Extension extender="spss.com" name="probability" value="0"/>
+</ScoreDistribution>
+<ScoreDistribution recordCount="14923" value="1" probability="1" confidence="1">
+<Extension extender="spss.com" name="probability" value="1"/>
+</ScoreDistribution>
+</Node>
+</Node>
+<Extension>
+<X-TreeModel>
+<X-Priors>
+<X-Prior-Value targetCategory="0" value="0.18315178718047"/>
+<X-Prior-Value targetCategory="1" value="0.81684821281953"/>
+</X-Priors>
+</X-TreeModel>
+</Extension>
+</TreeModel>
+</PMML>

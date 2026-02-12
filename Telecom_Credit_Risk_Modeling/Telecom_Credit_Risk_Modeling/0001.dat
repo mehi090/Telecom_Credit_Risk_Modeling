@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?><PMML version="4.2" xmlns="http://www.dmg.org/PMML-4_2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.dmg.org/PMML-4_2 pmml-4-2.xsd">
+	<Header copyright="(C) Copyright IBM Corp. 1989, 2016.">
+		<Application name="IBM SPSS Statistics 24.0" version="24.0.0.0"/>
+	</Header>
+	<DataDictionary numberOfFields="8">
+		<DataField dataType="double" displayName="Overdue_L6_FLG" name="Overdue_L6_FLG" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="0.0" property="valid" value="0"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+		</DataField>
+		<DataField dataType="double" displayName="MO_Barred_L6_CNT" name="MO_Barred_L6_CNT" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="0.0" property="valid" value="0"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+			<Value displayValue="2.0" property="valid" value="2"/>
+			<Value displayValue="3.0" property="valid" value="3"/>
+			<Value displayValue="4.0" property="valid" value="4"/>
+			<Value displayValue="5.0" property="valid" value="5"/>
+			<Value displayValue="6.0" property="valid" value="6"/>
+		</DataField>
+		<DataField dataType="double" displayName="MT_Barred_CNT" name="MT_Barred_CNT" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="0.0" property="valid" value="0"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+			<Value displayValue="2.0" property="valid" value="2"/>
+			<Value displayValue="3.0" property="valid" value="3"/>
+			<Value displayValue="4.0" property="valid" value="4"/>
+			<Value displayValue="5.0" property="valid" value="5"/>
+			<Value displayValue="6.0" property="valid" value="6"/>
+			<Value displayValue="7.0" property="valid" value="7"/>
+			<Value displayValue="8.0" property="valid" value="8"/>
+			<Value displayValue="9.0" property="valid" value="9"/>
+		</DataField>
+		<DataField dataType="double" displayName="Other_Phone_FLG" name="Other_Phone_FLG" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="0.0" property="valid" value="0"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+		</DataField>
+		<DataField dataType="double" displayName="Overdue_Sequential_L12_CNT" name="Overdue_Sequential_L12_CNT" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="0.0" property="valid" value="0"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+			<Value displayValue="2.0" property="valid" value="2"/>
+			<Value displayValue="3.0" property="valid" value="3"/>
+			<Value displayValue="4.0" property="valid" value="4"/>
+			<Value displayValue="5.0" property="valid" value="5"/>
+			<Value displayValue="6.0" property="valid" value="6"/>
+			<Value displayValue="7.0" property="valid" value="7"/>
+			<Value displayValue="8.0" property="valid" value="8"/>
+			<Value displayValue="9.0" property="valid" value="9"/>
+			<Value displayValue="10.0" property="valid" value="10"/>
+			<Value displayValue="11.0" property="valid" value="11"/>
+			<Value displayValue="12.0" property="valid" value="12"/>
+		</DataField>
+		<DataField dataType="double" displayName="Pay_Type_Distinct_CNT" name="Pay_Type_Distinct_CNT" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+			<Value displayValue="2.0" property="valid" value="2"/>
+			<Value displayValue="3.0" property="valid" value="3"/>
+			<Value displayValue="4.0" property="valid" value="4"/>
+		</DataField>
+		<DataField dataType="string" displayName="Pay_Type_Preferred_Method" name="Pay_Type_Preferred_Method" optype="categorical">
+			<Extension extender="spss.com" name="format" value="1"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="0"/>
+			<Value displayValue="Pay_Type_1" property="valid" value="Pay_Type_1"/>
+			<Value displayValue="Pay_Type_2" property="valid" value="Pay_Type_2"/>
+			<Value displayValue="Pay_Type_3" property="valid" value="Pay_Type_3"/>
+			<Value displayValue="Pay_Type_4" property="valid" value="Pay_Type_4"/>
+		</DataField>
+		<DataField dataType="double" displayName="Phone_CNT" name="Phone_CNT" optype="categorical">
+			<Extension extender="spss.com" name="format" value="5"/>
+			<Extension extender="spss.com" name="width" value="10"/>
+			<Extension extender="spss.com" name="decimals" value="3"/>
+			<Value displayValue="0.0" property="valid" value="0"/>
+			<Value displayValue="1.0" property="valid" value="1"/>
+			<Value displayValue="2.0" property="valid" value="2"/>
+			<Value displayValue="3.0" property="valid" value="3"/>
+		</DataField>
+	</DataDictionary>
+	<GeneralRegressionModel algorithmName="multinomialLogistic" functionName="classification" modelType="multinomialLogistic" targetVariableName="Overdue_L6_FLG">
+		<Extension extender="spss.com" name="numberParameters" value="45"/>
+		<MiningSchema>
+			<MiningField missingValueTreatment="asIs" name="Overdue_L6_FLG" usageType="predicted"/>
+			<MiningField missingValueTreatment="asIs" name="MO_Barred_L6_CNT" usageType="active"/>
+			<MiningField missingValueTreatment="asIs" name="MT_Barred_CNT" usageType="active"/>
+			<MiningField missingValueTreatment="asIs" name="Other_Phone_FLG" usageType="active"/>
+			<MiningField missingValueTreatment="asIs" name="Overdue_Sequential_L12_CNT" usageType="active"/>
+			<MiningField missingValueTreatment="asIs" name="Pay_Type_Distinct_CNT" usageType="active"/>
+			<MiningField missingValueTreatment="asIs" name="Pay_Type_Preferred_Method" usageType="active"/>
+			<MiningField missingValueTreatment="asIs" name="Phone_CNT" usageType="active"/>
+		</MiningSchema>
+		<ParameterList>
+			<Parameter label="Intercept" name="P0000001"/>
+			<Parameter label="[MO_Barred_L6_CNT=.000]" name="P0000002"/>
+			<Parameter label="[MO_Barred_L6_CNT=1.000]" name="P0000003"/>
+			<Parameter label="[MO_Barred_L6_CNT=2.000]" name="P0000004"/>
+			<Parameter label="[MO_Barred_L6_CNT=3.000]" name="P0000005"/>
+			<Parameter label="[MO_Barred_L6_CNT=4.000]" name="P0000006"/>
+			<Parameter label="[MO_Barred_L6_CNT=5.000]" name="P0000007"/>
+			<Parameter label="[MO_Barred_L6_CNT=6.000]" name="P0000008"/>
+			<Parameter label="[MT_Barred_CNT=.000]" name="P0000009"/>
+			<Parameter label="[MT_Barred_CNT=1.000]" name="P0000010"/>
+			<Parameter label="[MT_Barred_CNT=2.000]" name="P0000011"/>
+			<Parameter label="[MT_Barred_CNT=3.000]" name="P0000012"/>
+			<Parameter label="[MT_Barred_CNT=4.000]" name="P0000013"/>
+			<Parameter label="[MT_Barred_CNT=5.000]" name="P0000014"/>
+			<Parameter label="[MT_Barred_CNT=6.000]" name="P0000015"/>
+			<Parameter label="[MT_Barred_CNT=7.000]" name="P0000016"/>
+			<Parameter label="[MT_Barred_CNT=8.000]" name="P0000017"/>
+			<Parameter label="[MT_Barred_CNT=9.000]" name="P0000018"/>
+			<Parameter label="[Other_Phone_FLG=.000]" name="P0000019"/>
+			<Parameter label="[Other_Phone_FLG=1.000]" name="P0000020"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=.000]" name="P0000021"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=1.000]" name="P0000022"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=2.000]" name="P0000023"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=3.000]" name="P0000024"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=4.000]" name="P0000025"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=5.000]" name="P0000026"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=6.000]" name="P0000027"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=7.000]" name="P0000028"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=8.000]" name="P0000029"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=9.000]" name="P0000030"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=10.000]" name="P0000031"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=11.000]" name="P0000032"/>
+			<Parameter label="[Overdue_Sequential_L12_CNT=12.000]" name="P0000033"/>
+			<Parameter label="[Pay_Type_Distinct_CNT=1.000]" name="P0000034"/>
+			<Parameter label="[Pay_Type_Distinct_CNT=2.000]" name="P0000035"/>
+			<Parameter label="[Pay_Type_Distinct_CNT=3.000]" name="P0000036"/>
+			<Parameter label="[Pay_Type_Distinct_CNT=4.000]" name="P0000037"/>
+			<Parameter label="[Pay_Type_Preferred_Method=Pay_Type_1]" name="P0000038"/>
+			<Parameter label="[Pay_Type_Preferred_Method=Pay_Type_2]" name="P0000039"/>
+			<Parameter label="[Pay_Type_Preferred_Method=Pay_Type_3]" name="P0000040"/>
+			<Parameter label="[Pay_Type_Preferred_Method=Pay_Type_4]" name="P0000041"/>
+			<Parameter label="[Phone_CNT=.000]" name="P0000042"/>
+			<Parameter label="[Phone_CNT=1.000]" name="P0000043"/>
+			<Parameter label="[Phone_CNT=2.000]" name="P0000044"/>
+			<Parameter label="[Phone_CNT=3.000]" name="P0000045"/>
+		</ParameterList>
+		<FactorList>
+			<Predictor name="MO_Barred_L6_CNT"/>
+			<Predictor name="MT_Barred_CNT"/>
+			<Predictor name="Other_Phone_FLG"/>
+			<Predictor name="Overdue_Sequential_L12_CNT"/>
+			<Predictor name="Pay_Type_Distinct_CNT"/>
+			<Predictor name="Pay_Type_Preferred_Method"/>
+			<Predictor name="Phone_CNT"/>
+		</FactorList>
+		<CovariateList>
+		</CovariateList>
+		<PPMatrix>
+			<PPCell parameterName="P0000002" predictorName="MO_Barred_L6_CNT" value="0"/>
+			<PPCell parameterName="P0000003" predictorName="MO_Barred_L6_CNT" value="1"/>
+			<PPCell parameterName="P0000004" predictorName="MO_Barred_L6_CNT" value="2"/>
+			<PPCell parameterName="P0000005" predictorName="MO_Barred_L6_CNT" value="3"/>
+			<PPCell parameterName="P0000006" predictorName="MO_Barred_L6_CNT" value="4"/>
+			<PPCell parameterName="P0000007" predictorName="MO_Barred_L6_CNT" value="5"/>
+			<PPCell parameterName="P0000008" predictorName="MO_Barred_L6_CNT" value="6"/>
+			<PPCell parameterName="P0000009" predictorName="MT_Barred_CNT" value="0"/>
+			<PPCell parameterName="P0000010" predictorName="MT_Barred_CNT" value="1"/>
+			<PPCell parameterName="P0000011" predictorName="MT_Barred_CNT" value="2"/>
+			<PPCell parameterName="P0000012" predictorName="MT_Barred_CNT" value="3"/>
+			<PPCell parameterName="P0000013" predictorName="MT_Barred_CNT" value="4"/>
+			<PPCell parameterName="P0000014" predictorName="MT_Barred_CNT" value="5"/>
+			<PPCell parameterName="P0000015" predictorName="MT_Barred_CNT" value="6"/>
+			<PPCell parameterName="P0000016" predictorName="MT_Barred_CNT" value="7"/>
+			<PPCell parameterName="P0000017" predictorName="MT_Barred_CNT" value="8"/>
+			<PPCell parameterName="P0000018" predictorName="MT_Barred_CNT" value="9"/>
+			<PPCell parameterName="P0000019" predictorName="Other_Phone_FLG" value="0"/>
+			<PPCell parameterName="P0000020" predictorName="Other_Phone_FLG" value="1"/>
+			<PPCell parameterName="P0000021" predictorName="Overdue_Sequential_L12_CNT" value="0"/>
+			<PPCell parameterName="P0000022" predictorName="Overdue_Sequential_L12_CNT" value="1"/>
+			<PPCell parameterName="P0000023" predictorName="Overdue_Sequential_L12_CNT" value="2"/>
+			<PPCell parameterName="P0000024" predictorName="Overdue_Sequential_L12_CNT" value="3"/>
+			<PPCell parameterName="P0000025" predictorName="Overdue_Sequential_L12_CNT" value="4"/>
+			<PPCell parameterName="P0000026" predictorName="Overdue_Sequential_L12_CNT" value="5"/>
+			<PPCell parameterName="P0000027" predictorName="Overdue_Sequential_L12_CNT" value="6"/>
+			<PPCell parameterName="P0000028" predictorName="Overdue_Sequential_L12_CNT" value="7"/>
+			<PPCell parameterName="P0000029" predictorName="Overdue_Sequential_L12_CNT" value="8"/>
+			<PPCell parameterName="P0000030" predictorName="Overdue_Sequential_L12_CNT" value="9"/>
+			<PPCell parameterName="P0000031" predictorName="Overdue_Sequential_L12_CNT" value="10"/>
+			<PPCell parameterName="P0000032" predictorName="Overdue_Sequential_L12_CNT" value="11"/>
+			<PPCell parameterName="P0000033" predictorName="Overdue_Sequential_L12_CNT" value="12"/>
+			<PPCell parameterName="P0000034" predictorName="Pay_Type_Distinct_CNT" value="1"/>
+			<PPCell parameterName="P0000035" predictorName="Pay_Type_Distinct_CNT" value="2"/>
+			<PPCell parameterName="P0000036" predictorName="Pay_Type_Distinct_CNT" value="3"/>
+			<PPCell parameterName="P0000037" predictorName="Pay_Type_Distinct_CNT" value="4"/>
+			<PPCell parameterName="P0000038" predictorName="Pay_Type_Preferred_Method" value="Pay_Type_1"/>
+			<PPCell parameterName="P0000039" predictorName="Pay_Type_Preferred_Method" value="Pay_Type_2"/>
+			<PPCell parameterName="P0000040" predictorName="Pay_Type_Preferred_Method" value="Pay_Type_3"/>
+			<PPCell parameterName="P0000041" predictorName="Pay_Type_Preferred_Method" value="Pay_Type_4"/>
+			<PPCell parameterName="P0000042" predictorName="Phone_CNT" value="0"/>
+			<PPCell parameterName="P0000043" predictorName="Phone_CNT" value="1"/>
+			<PPCell parameterName="P0000044" predictorName="Phone_CNT" value="2"/>
+			<PPCell parameterName="P0000045" predictorName="Phone_CNT" value="3"/>
+		</PPMatrix>
+		<ParamMatrix>
+			<PCell beta="49.3259172260783" df="1" parameterName="P0000001" targetCategory="1"/>
+			<PCell beta="-16.837602080809" df="1" parameterName="P0000002" targetCategory="1"/>
+			<PCell beta="-14.7195344826643" df="1" parameterName="P0000003" targetCategory="1"/>
+			<PCell beta="1.52417032685289" df="1" parameterName="P0000004" targetCategory="1"/>
+			<PCell beta="1.45761919310027" df="1" parameterName="P0000005" targetCategory="1"/>
+			<PCell beta="0.993983224866247" df="1" parameterName="P0000006" targetCategory="1"/>
+			<PCell beta="0.626396124481851" df="1" parameterName="P0000007" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000008" targetCategory="1"/>
+			<PCell beta="2.6659585299358" df="1" parameterName="P0000009" targetCategory="1"/>
+			<PCell beta="1.95255443119343" df="1" parameterName="P0000010" targetCategory="1"/>
+			<PCell beta="2.37281940333033" df="1" parameterName="P0000011" targetCategory="1"/>
+			<PCell beta="1.86001943361287" df="1" parameterName="P0000012" targetCategory="1"/>
+			<PCell beta="0.836357444092308" df="1" parameterName="P0000013" targetCategory="1"/>
+			<PCell beta="0.0723380658761913" df="1" parameterName="P0000014" targetCategory="1"/>
+			<PCell beta="19.0895032142666" df="1" parameterName="P0000015" targetCategory="1"/>
+			<PCell beta="17.4501671876958" df="1" parameterName="P0000016" targetCategory="1"/>
+			<PCell beta="1.82849433350421" df="1" parameterName="P0000017" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000018" targetCategory="1"/>
+			<PCell beta="-0.529620467951249" df="1" parameterName="P0000019" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000020" targetCategory="1"/>
+			<PCell beta="-49.3475167180349" df="1" parameterName="P0000021" targetCategory="1"/>
+			<PCell beta="-17.5538709089699" df="1" parameterName="P0000022" targetCategory="1"/>
+			<PCell beta="-16.7954666414937" df="1" parameterName="P0000023" targetCategory="1"/>
+			<PCell beta="-16.7149455210152" df="1" parameterName="P0000024" targetCategory="1"/>
+			<PCell beta="-16.3636854682886" df="1" parameterName="P0000025" targetCategory="1"/>
+			<PCell beta="-16.1154873468391" df="1" parameterName="P0000026" targetCategory="1"/>
+			<PCell beta="-15.2240330245251" df="1" parameterName="P0000027" targetCategory="1"/>
+			<PCell beta="-14.9611058126726" df="1" parameterName="P0000028" targetCategory="1"/>
+			<PCell beta="-15.3757798212331" df="1" parameterName="P0000029" targetCategory="1"/>
+			<PCell beta="-13.2375608495964" df="1" parameterName="P0000030" targetCategory="1"/>
+			<PCell beta="-0.432366523992912" df="1" parameterName="P0000031" targetCategory="1"/>
+			<PCell beta="-0.907274835901376" df="1" parameterName="P0000032" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000033" targetCategory="1"/>
+			<PCell beta="-16.9028589555601" df="1" parameterName="P0000034" targetCategory="1"/>
+			<PCell beta="-15.8910049992568" df="1" parameterName="P0000035" targetCategory="1"/>
+			<PCell beta="-15.3130964699636" df="1" parameterName="P0000036" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000037" targetCategory="1"/>
+			<PCell beta="-1.54448233799258" df="1" parameterName="P0000038" targetCategory="1"/>
+			<PCell beta="0.0325431450137533" df="1" parameterName="P0000039" targetCategory="1"/>
+			<PCell beta="-0.617699456383159" df="1" parameterName="P0000040" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000041" targetCategory="1"/>
+			<PCell beta="0.857485134595038" df="1" parameterName="P0000042" targetCategory="1"/>
+			<PCell beta="0.320318415829033" df="1" parameterName="P0000043" targetCategory="1"/>
+			<PCell beta="0.0781846533574399" df="1" parameterName="P0000044" targetCategory="1"/>
+			<PCell beta="0" df="0" parameterName="P0000045" targetCategory="1"/>
+		</ParamMatrix>
+	</GeneralRegressionModel>
+</PMML>
